@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Agência Criativa Web — Contato</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=Six+Caps&family=Ultra&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos.css">
+  <script src="scripts.js" defer></script>
+</head>
+<body class="pagina-interna pagina-contato">
+  <header class="topo-site">
+    <nav class="menu-principal">
+      <a href="index.html" class="menu-link">Início</a>
+      <a href="sobre.html" class="menu-link">Sobre nós</a>
+      <a href="servicos.html" class="menu-link">Serviços</a>
+      <a href="depoimentos.html" class="menu-link">Depoimentos</a>
+      <a href="contato.html" class="menu-link ativo">Contato</a>
+    </nav>
+  </header>
+
+  <main class="conteudo-interno">
+    <section class="cabecalho-interno js-reveal js-slide-up">
+      <span class="label-topo">Contato</span>
+      <h1 class="titulo-interno">
+        Vamos ilustrar sua presença digital?
+      </h1>
+      <p class="subtitulo-interno">
+        Me conta sobre o seu projeto que eu te respondo com um plano psicodélico sob medida.
+      </p>
+    </section>
+
+    <section class="grid-contato js-reveal js-slide-left">
+      <form class="form-contato" autocomplete="off">
+        <label for="nome">Nome</label>
+        <input type="text" id="nome" name="nome" required>
+
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="mensagem">Mensagem</label>
+        <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+
+        <button type="submit" class="botao botao-gradiente js-botao-cta">
+          Enviar meu delírio criativo
+        </button>
+      </form>
+
+      <div class="contato-ilustra js-parallax">
+        <div class="contato-ilustra-card">
+          <img src="img/contato-mensagem.png" alt="Laptop com mensagens fofas" class="contato-img">
+        </div>
+
+        <div class="contato-info">
+          <p><strong>Endereço:</strong> Rua dos Pixels Psicodélicos, 404 – Multiverso Web</p>
+          <p><strong>Telefone:</strong> (11) 99999-9999</p>
+          <p><strong>E-mail:</strong> contato@agenciacriativaweb.com</p>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
