@@ -1,18 +1,16 @@
 // scripts.js
-// animações de scroll + parallax suave + feedback nos botões
+// reveal on scroll + parallax + micro efeito em botões principais
 
 document.addEventListener("DOMContentLoaded", () => {
-  /* ===========================
-     REVEAL ON SCROLL
-  ============================ */
-  const revelaveis = document.querySelectorAll(".js-reveal");
+  /* REVEAL ON SCROLL */
+  const revealEls = document.querySelectorAll(".reveal");
 
-  const observer = new IntersectionObserver(
+  const revealObserver = new IntersectionObserver(
     (entries) => {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
-          entry.target.classList.add("visivel");
-          observer.unobserve(entry.target);
+          entry.target.classList.add("reveal--visible");
+          revealObserver.unobserve(entry.target);
         }
       });
     },
@@ -21,39 +19,35 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   );
 
-  revelaveis.forEach((el) => observer.observe(el));
+  revealEls.forEach((el) => revealObserver.observe(el));
 
-  /* ===========================
-     PARALLAX LEVE
-  ============================ */
-  const parallaxEls = document.querySelectorAll(".js-parallax");
+  /* PARALLAX SUAVE */
+  const parallaxEls = document.querySelectorAll(".parallax");
 
   window.addEventListener("scroll", () => {
     const scrollY = window.scrollY || window.pageYOffset;
     parallaxEls.forEach((el) => {
-      const velocidade = 0.08; // leve
-      const desloc = scrollY * velocidade;
-      el.style.transform = `translateY(${desloc}px)`;
+      const speed = 0.08;
+      const offset = scrollY * speed;
+      el.style.transform = `translateY(${offset}px)`;
     });
   });
 
-  /* ===========================
-     EFEITO NOS BOTÕES CTA
-  ============================ */
-  const ctas = document.querySelectorAll(".js-botao-cta");
+  /* EFEITO NOS BOTÕES CTA */
+  const ctaButtons = document.querySelectorAll(".button--primary.button--cta");
 
-  ctas.forEach((botao) => {
-    botao.addEventListener("mousemove", (e) => {
-      const rect = botao.getBoundingClientRect();
-      const x = e.clientX - rect.left;
-      const y = e.clientY - rect.top;
-      botao.style.setProperty("--mx", `${x}px`);
-      botao.style.setProperty("--my", `${y}px`);
+  ctaButtons.forEach((button) => {
+    button.addEventListener("mousemove", (event) => {
+      const rect = button.getBoundingClientRect();
+      const x = event.clientX - rect.left;
+      const y = event.clientY - rect.top;
+      button.style.setProperty("--mx", `${x}px`);
+      button.style.setProperty("--my", `${y}px`);
     });
 
-    botao.addEventListener("click", () => {
-      botao.classList.add("clicado");
-      setTimeout(() => botao.classList.remove("clicado"), 250);
+    button.addEventListener("click", () => {
+      button.classList.add("button--clicked");
+      setTimeout(() => button.classList.remove("button--clicked"), 200);
     });
   });
 });

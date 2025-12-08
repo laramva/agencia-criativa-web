@@ -1,113 +1,123 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="UTF-8" />
   <title>Agência Criativa Web — Home</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <!-- Google Fonts: Ultra + Six Caps -->
-  <link href="https://fonts.googleapis.com/css2?family=Six+Caps&family=Ultra&display=swap" rel="stylesheet">
+  <!-- ULTRA + SIX CAPS -->
+  <link href="https://fonts.googleapis.com/css2?family=Six+Caps&family=Ultra&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="estilos.css">
+  <link rel="stylesheet" href="estilos.css" />
   <script src="scripts.js" defer></script>
 </head>
-<body>
-  <header class="topo-site">
-    <nav class="menu-principal">
-      <a href="index.html" class="menu-link ativo">Início</a>
-      <a href="sobre.html" class="menu-link">Sobre nós</a>
-      <a href="servicos.html" class="menu-link">Serviços</a>
-      <a href="depoimentos.html" class="menu-link">Depoimentos</a>
-      <a href="contato.html" class="menu-link">Contato</a>
+
+<body class="page page--home">
+  <header class="site-header">
+    <nav class="site-header__nav">
+      <a href="index.html" class="site-header__link site-header__link--active">Início</a>
+      <a href="sobre.html" class="site-header__link">Sobre nós</a>
+      <a href="servicos.html" class="site-header__link">Serviços</a>
+      <a href="depoimentos.html" class="site-header__link">Depoimentos</a>
+      <a href="contato.html" class="site-header__link">Contato</a>
     </nav>
   </header>
 
-  <main>
-    <!-- LOGO POSTER RETRÔ -->
-    <section class="sessao-logo js-reveal js-slide-up">
-      <img src="img/logo-agencia-criativa-web.png" alt="Agência Criativa Web" class="logo-poster">
+  <main class="page__main">
+    <!-- LOGO POSTER -->
+    <section class="logo-section reveal">
+      <img src="img/logo-agencia-criativa-web.png" alt="Agência Criativa Web" class="logo-section__image" />
     </section>
 
-    <!-- HERO PRINCIPAL -->
-    <section class="hero js-reveal js-slide-up">
-      <div class="hero-conteudo">
-        <p class="hero-tagline">Web design ilustrado & psicodélico</p>
-        <h1 class="hero-titulo">
-          Sites ilustrados que parecem um<br>
-          <span>sonho retrô</span>.
+    <!-- HERO -->
+    <section class="hero reveal hero--slide-up">
+      <div class="hero__content">
+        <p class="hero__tagline">Web design ilustrado & psicodélico</p>
+        <h1 class="hero__title">
+          Sites ilustrados que parecem um<br />
+          <span class="hero__title-highlight">sonho retrô</span>.
         </h1>
-        <p class="hero-texto">
+        <p class="hero__text">
           Criação de experiências digitais fofas, psicodélicas e nada corporativas.
           Layouts cheios de ilustrações, com tons pastéis e um toque de nostalgia
           para quem quer ser lembrado.
         </p>
 
-        <div class="hero-botoes">
-          <a href="contato.html" class="botao botao-gradiente js-botao-cta">
-            Quero um site psicodélico
-          </a>
-          <a href="servicos.html" class="botao botao-fantasma">
-            Ver serviços
-          </a>
+        <div class="hero__actions">
+          <a href="contato.html" class="button button--primary button--cta">Quero um site psicodélico</a>
+          <a href="servicos.html" class="button button--outline">Ver serviços</a>
         </div>
 
-        <p class="hero-sub">
+        <p class="hero__subtext">
           Perfeito para portfólios ilustrados, lojas criativas, projetos artísticos
           e marcas que não querem parecer “corporativas demais”.
         </p>
 
-        <!-- ILUSTRAÇÕES SOLTAS NO HERO -->
-        <div class="hero-icones">
-          <img src="img/medio-ferramentas.png" alt="Ferramentas criativas" class="icone flutuante js-parallax">
-          <img src="img/elementos-estrelas.png" alt="Estrelas fofas" class="icone flutuante atras js-parallax">
+        <div class="hero__icons">
+          <img src="img/medio-ferramentas.png" alt="Ferramentas criativas" class="hero__icon parallax" />
+          <img src="img/elementos-estrelas.png" alt="Estrelas fofas" class="hero__icon hero__icon--back parallax" />
         </div>
       </div>
 
-      <div class="hero-ilustracao js-parallax">
-        <img src="img/medio-monitor.png" alt="Computador psicodélico" class="hero-img-principal">
-        <img src="img/pattern.png" alt="Padrão psicodélico" class="hero-pattern">
+      <div class="hero__illustration parallax">
+        <img src="img/medio-monitor.png" alt="Computador psicodélico" class="hero__image" />
+        <img src="img/pattern.png" alt="Padrão psicodélico" class="hero__pattern" />
       </div>
     </section>
 
-    <!-- MINI FAIXA PROCESSO -->
-    <section class="sessao-processo js-reveal js-slide-left">
-      <div class="processo-card">
-        <img src="img/processo-criacao.png" alt="Processo: ideia, design e código" class="processo-img">
-        <p class="processo-texto">
+    <!-- MINI PROCESSO -->
+    <section class="process-strip reveal process-strip--slide-left">
+      <div class="process-strip__card">
+        <img src="img/processo-criacao.png" alt="Processo de criação" class="process-strip__image" />
+        <p class="process-strip__text">
           Da ideia ao código: direção de arte, UI ilustrada e desenvolvimento front-end
           em um fluxo colorido e organizado.
         </p>
       </div>
     </section>
 
-    <!-- FAIXA SERVIÇOS RESUMO -->
-    <section class="sessao-resumo-servicos js-reveal js-slide-right">
-      <div class="servicos-resumo-grid">
-        <article class="servico-resumo-card">
-          <img src="img/web-design.png" alt="Web design ilustrado" class="servico-resumo-img">
-          <h2 class="servico-resumo-titulo">Web Design ilustrado</h2>
-          <p>Layouts autorais com storytelling visual e interfaces que parecem pôsteres.</p>
+    <!-- RESUMO SERVIÇOS -->
+    <section class="highlight-services reveal highlight-services--slide-right">
+      <div class="highlight-services__grid">
+        <article class="highlight-card">
+          <img src="img/web-design.png" alt="Web design ilustrado" class="highlight-card__image" />
+          <h2 class="highlight-card__title">Web Design ilustrado</h2>
+          <p class="highlight-card__text">
+            Layouts autorais com storytelling visual e interfaces que parecem pôsteres.
+          </p>
         </article>
 
-        <article class="servico-resumo-card">
-          <img src="img/desenvolvimento-web.png" alt="Código fofinho" class="servico-resumo-img">
-          <h2 class="servico-resumo-titulo">Front-end psicodélico</h2>
-          <p>HTML, CSS e JavaScript com performance, acessibilidade e micro animações.</p>
+        <article class="highlight-card">
+          <img src="img/desenvolvimento-web.png" alt="Código fofinho" class="highlight-card__image" />
+          <h2 class="highlight-card__title">Front-end psicodélico</h2>
+          <p class="highlight-card__text">
+            HTML, CSS e JavaScript com performance, acessibilidade e micro animações.
+          </p>
         </article>
 
-        <article class="servico-resumo-card">
-          <img src="img/branding.png" alt="Branding ilustrado" class="servico-resumo-img">
-          <h2 class="servico-resumo-titulo">Branding & identidade</h2>
-          <p>Paletas, mascotes, logo ilustrada e sistemas visuais para marcas fora da caixa.</p>
+        <article class="highlight-card">
+          <img src="img/branding.png" alt="Branding ilustrado" class="highlight-card__image" />
+          <h2 class="highlight-card__title">Branding & identidade</h2>
+          <p class="highlight-card__text">
+            Paletas, mascotes, logo ilustrada e sistemas visuais para marcas fora da caixa.
+          </p>
         </article>
 
-        <article class="servico-resumo-card">
-          <img src="img/ilustracao-dir-arte.png" alt="Direção de arte" class="servico-resumo-img">
-          <h2 class="servico-resumo-titulo">Ilustração & direção de arte</h2>
-          <p>Ilustrações exclusivas para sites, campanhas, redes sociais e produtos digitais.</p>
+        <article class="highlight-card">
+          <img src="img/ilustracao-dir-arte.png" alt="Direção de arte" class="highlight-card__image" />
+          <h2 class="highlight-card__title">Ilustração & direção de arte</h2>
+          <p class="highlight-card__text">
+            Ilustrações exclusivas para sites, campanhas, redes sociais e produtos digitais.
+          </p>
         </article>
       </div>
     </section>
   </main>
+
+  <footer class="site-footer">
+    <p class="site-footer__text">
+      © 2025 Agência Criativa Web — pixels em estado de transe retrô.
+    </p>
+  </footer>
 </body>
 </html>

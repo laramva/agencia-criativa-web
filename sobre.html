@@ -1,61 +1,68 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="UTF-8" />
   <title>Agência Criativa Web — Sobre nós</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <link href="https://fonts.googleapis.com/css2?family=Six+Caps&family=Ultra&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="estilos.css">
+  <link href="https://fonts.googleapis.com/css2?family=Six+Caps&family=Ultra&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="estilos.css" />
   <script src="scripts.js" defer></script>
 </head>
-<body class="pagina-interna pagina-sobre">
-  <header class="topo-site">
-    <nav class="menu-principal">
-      <a href="index.html" class="menu-link">Início</a>
-      <a href="sobre.html" class="menu-link ativo">Sobre nós</a>
-      <a href="servicos.html" class="menu-link">Serviços</a>
-      <a href="depoimentos.html" class="menu-link">Depoimentos</a>
-      <a href="contato.html" class="menu-link">Contato</a>
+
+<body class="page page--internal page--about">
+  <header class="site-header">
+    <nav class="site-header__nav">
+      <a href="index.html" class="site-header__link">Início</a>
+      <a href="sobre.html" class="site-header__link site-header__link--active">Sobre nós</a>
+      <a href="servicos.html" class="site-header__link">Serviços</a>
+      <a href="depoimentos.html" class="site-header__link">Depoimentos</a>
+      <a href="contato.html" class="site-header__link">Contato</a>
     </nav>
   </header>
 
-  <main class="conteudo-interno">
-    <section class="cabecalho-interno js-reveal js-slide-up">
-      <span class="label-topo">Sobre nós</span>
-      <h1 class="titulo-interno">
+  <main class="page__main">
+    <section class="section-header reveal section-header--center">
+      <span class="section-header__label">Sobre nós</span>
+      <h1 class="section-header__title">
         Uma agência que mistura código, pastel e lápis de cor.
       </h1>
+      <p class="section-header__subtitle">
+        A Agência Criativa Web nasceu da cabeça de quem sempre amou desenho, cadernos rabiscados,
+        layouts estranhos e sites cheios de personalidade.
+      </p>
     </section>
 
-    <section class="grid-sobre js-reveal js-slide-left">
-      <div class="texto-sobre">
-        <p>
-          A Agência Criativa Web nasceu da cabeça de quem sempre amou desenho,
-          cadernos rabiscados, layouts estranhos e sites cheios de personalidade.
-        </p>
-        <p>
-          Aqui, cada tela é pensada como se fosse um pôster ilustrado que você colocaria
-          na parede. Unimos direção de arte, ilustração digital e desenvolvimento front-end
-          para criar experiências fofas, funcionais e responsivas.
-        </p>
-        <ul>
-          <li>Layouts autorais com estética retrô-psicodélica.</li>
-          <li>Foco em portfólios, pequenos negócios e projetos criativos.</li>
-          <li>Código organizado, acessível e pronto para crescer.</li>
-        </ul>
+    <section class="about reveal about--slide-left">
+      <div class="about__grid">
+        <div class="about__text">
+          <p>
+            Aqui, cada tela é pensada como se fosse um pôster ilustrado que você colocaria na parede.
+            Unimos direção de arte, ilustração digital e desenvolvimento front-end para criar experiências
+            fofas, funcionais e responsivas.
+          </p>
+          <ul class="about__list">
+            <li class="about__item">Layouts autorais com estética retrô-psicodélica.</li>
+            <li class="about__item">Foco em portfólios, pequenos negócios e projetos criativos.</li>
+            <li class="about__item">Código organizado, acessível e pronto para crescer.</li>
+          </ul>
 
-        <div class="selo-sobre js-reveal js-zoom">
-          <img src="img/elementos-estrelas.png" alt="Estrelas sorridentes">
-          <span>Pixels em transe criativo desde 2025</span>
+          <div class="about__badge">
+            <img src="img/elementos-estrelas.png" alt="Estrelas sorridentes" class="about__badge-icon" />
+            <span class="about__badge-text">Pixels em transe criativo desde 2025</span>
+          </div>
         </div>
-      </div>
 
-      <div class="ilustra-sobre js-parallax">
-        <img src="img/medio-flor.png" alt="Margarida psicodélica" class="img-principal">
-        <img src="img/pattern.png" alt="Padrão floral" class="img-fundo">
+        <figure class="about__figure parallax">
+          <img src="img/medio-flor.png" alt="Margarida psicodélica" class="about__image" />
+          <img src="img/pattern.png" alt="Padrão floral" class="about__pattern" />
+        </figure>
       </div>
     </section>
   </main>
+
+  <footer class="site-footer">
+    <p class="site-footer__text">© 2025 Agência Criativa Web.</p>
+  </footer>
 </body>
 </html>

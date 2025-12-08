@@ -1,64 +1,77 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="UTF-8" />
   <title>Agência Criativa Web — Contato</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <link href="https://fonts.googleapis.com/css2?family=Six+Caps&family=Ultra&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="estilos.css">
+  <link href="https://fonts.googleapis.com/css2?family=Six+Caps&family=Ultra&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="estilos.css" />
   <script src="scripts.js" defer></script>
 </head>
-<body class="pagina-interna pagina-contato">
-  <header class="topo-site">
-    <nav class="menu-principal">
-      <a href="index.html" class="menu-link">Início</a>
-      <a href="sobre.html" class="menu-link">Sobre nós</a>
-      <a href="servicos.html" class="menu-link">Serviços</a>
-      <a href="depoimentos.html" class="menu-link">Depoimentos</a>
-      <a href="contato.html" class="menu-link ativo">Contato</a>
+
+<body class="page page--internal page--contact">
+  <header class="site-header">
+    <nav class="site-header__nav">
+      <a href="index.html" class="site-header__link">Início</a>
+      <a href="sobre.html" class="site-header__link">Sobre nós</a>
+      <a href="servicos.html" class="site-header__link">Serviços</a>
+      <a href="depoimentos.html" class="site-header__link">Depoimentos</a>
+      <a href="contato.html" class="site-header__link site-header__link--active">Contato</a>
     </nav>
   </header>
 
-  <main class="conteudo-interno">
-    <section class="cabecalho-interno js-reveal js-slide-up">
-      <span class="label-topo">Contato</span>
-      <h1 class="titulo-interno">
+  <main class="page__main">
+    <section class="section-header reveal section-header--center">
+      <span class="section-header__label">Contato</span>
+      <h1 class="section-header__title">
         Vamos ilustrar sua presença digital?
       </h1>
-      <p class="subtitulo-interno">
+      <p class="section-header__subtitle">
         Me conta sobre o seu projeto que eu te respondo com um plano psicodélico sob medida.
       </p>
     </section>
 
-    <section class="grid-contato js-reveal js-slide-left">
-      <form class="form-contato" autocomplete="off">
-        <label for="nome">Nome</label>
-        <input type="text" id="nome" name="nome" required>
+    <section class="contact">
+      <div class="contact__grid">
+        <form class="contact__form reveal" autocomplete="off">
+          <div class="contact__field">
+            <label for="nome" class="contact__label">Nome</label>
+            <input type="text" id="nome" name="nome" class="contact__input" required />
+          </div>
 
-        <label for="email">E-mail</label>
-        <input type="email" id="email" name="email" required>
+          <div class="contact__field">
+            <label for="email" class="contact__label">E-mail</label>
+            <input type="email" id="email" name="email" class="contact__input" required />
+          </div>
 
-        <label for="mensagem">Mensagem</label>
-        <textarea id="mensagem" name="mensagem" rows="5" required></textarea>
+          <div class="contact__field">
+            <label for="mensagem" class="contact__label">Mensagem</label>
+            <textarea id="mensagem" name="mensagem" rows="5" class="contact__textarea" required></textarea>
+          </div>
 
-        <button type="submit" class="botao botao-gradiente js-botao-cta">
-          Enviar meu delírio criativo
-        </button>
-      </form>
+          <button type="submit" class="button button--primary button--cta">
+            Enviar meu delírio criativo
+          </button>
+        </form>
 
-      <div class="contato-ilustra js-parallax">
-        <div class="contato-ilustra-card">
-          <img src="img/contato-mensagem.png" alt="Laptop com mensagens fofas" class="contato-img">
-        </div>
+        <aside class="contact__aside parallax">
+          <div class="contact__card">
+            <img src="img/contato-mensagem.png" alt="Laptop com mensagens fofas" class="contact__image" />
+          </div>
 
-        <div class="contato-info">
-          <p><strong>Endereço:</strong> Rua dos Pixels Psicodélicos, 404 – Multiverso Web</p>
-          <p><strong>Telefone:</strong> (11) 99999-9999</p>
-          <p><strong>E-mail:</strong> contato@agenciacriativaweb.com</p>
-        </div>
+          <div class="contact__info">
+            <p><strong>Endereço:</strong> Rua dos Pixels Psicodélicos, 404 – Multiverso Web</p>
+            <p><strong>Telefone:</strong> (11) 99999-9999</p>
+            <p><strong>E-mail:</strong> contato@agenciacriativaweb.com</p>
+          </div>
+        </aside>
       </div>
     </section>
   </main>
+
+  <footer class="site-footer">
+    <p class="site-footer__text">© 2025 Agência Criativa Web.</p>
+  </footer>
 </body>
 </html>
